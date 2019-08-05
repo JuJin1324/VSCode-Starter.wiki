@@ -2,7 +2,7 @@
 대문자로 표기만 하였을 뿐 해당 대문자가 shift + 소문자가 아닙니다.
 
 ## 라인
-설명       |  Windows  | MacOS
+설명       |  Windows  | macOS
 --------- | --------- | ---------
 라인 삭제         | ctrl + shift + K            | command + shift + K
 라인 위/아래로 복사 | shift + alt + ↑ 혹은 ↓    | 동일
@@ -11,7 +11,7 @@
 라인 내용 위/아래로 이동 | alt + ↑ 혹은 ↓       | 동일
 
 ## 코드 탐색
-설명       |  Windows   | MacOS
+설명       |  Windows   | macOS
 --------- | ---------  | ---------
 해당 커서 소스로 이동 | F12 | 동일
 이전 소스로 이동 | alt + ← | ctrl + -
