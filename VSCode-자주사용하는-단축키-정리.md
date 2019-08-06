@@ -9,7 +9,7 @@
 커서 라인 전체 선택 | ctrl + L                | command + L
 선택 라인번호로 이동 | ctrl + G                   | 동일
 라인 내용 위/아래로 이동 | alt + ↑ 혹은 ↓       | 동일
-정렬 | ctrl + K + F | 동일
+정렬 | ctrl + A로 전체선택 후 ctrl + K + F | 동일
 
 ## 코드 탐색
 설명       |  Windows   | macOS
