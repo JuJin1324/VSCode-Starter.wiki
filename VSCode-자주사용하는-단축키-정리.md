@@ -17,3 +17,4 @@
 해당 커서 소스로 이동 | F12 | 동일
 이전 소스로 이동 | alt + ← | ctrl + -
 앞 소스로 이동  | alt + → | ctrl + shift + - 
+전체 검색 | ctrl + shift + F 후 검색어 입력 Enter | 동일
